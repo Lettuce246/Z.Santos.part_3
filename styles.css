@@ -1,0 +1,40 @@
+body {
+    background-color: #252026;
+    display: grid;
+    justify-items: center;
+    overflow: hidden;
+}
+
+h1, h2 {
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+}
+
+p {
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    color: white;
+}
+
+#canvas {
+    background-color: rgb(70, 11, 78);
+}
+
+#coordinates-display {
+    color: white;
+    margin-left: 2000px;
+    margin-top: -150px;
+    font-size: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#coords-mouse {
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    margin-left: 1150px;
+    margin-top: -150px;
+
+}
